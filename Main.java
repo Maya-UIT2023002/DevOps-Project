@@ -6,23 +6,24 @@ public class Main {
 
         Scanner sc = new Scanner(System.in);
 
-        Add addObj = new Add();
-        Sub subObj = new Sub();
-        Mul mulObj = new Mul();
-        Div divObj = new Div();
+        //Add addObj = new Add();
+        Substraction subObj = new Substraction();
+        //Mul mulObj = new Mul();
+        //Div divObj = new Div();
 
         System.out.print("Enter first number: ");
-        int a = sc.nextInt();
+        double a = sc.nextInt();
 
         System.out.print("Enter second number: ");
-        int b = sc.nextInt();
+        double b = sc.nextInt();
 
         System.out.println("\n1. Add");
         System.out.println("2. Subtract");
         System.out.println("3. Multiply");
         System.out.println("4. Divide");
 
-        System.out.print("Enter your choice: ");
+        System.out.print("Enter your choice: "); 
+        
         int choice = sc.nextInt();
 
         switch (choice) {

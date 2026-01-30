@@ -1,9 +1,5 @@
-public class Substraction{
-    double a ;
-    double b;
-
-    public static double sub(double a, double b){
+public class Substraction {
+    public int sub(int a, int b) {
         return a - b;
     }
-
 }
